@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy – Where your patients' photos live – DentalSnap</title>
+  <meta name="description" content="DentalSnap keeps patient photos on the office phone and the office PC only, encrypted at rest, with no cloud account. Written for BC practices under PIPA and PIPEDA.">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css?v=20261116a">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/wordmark-white.png" alt="DentalSnap" width="680" height="180"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" onclick="var n=document.getElementById('site-nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+    <nav class="site-nav" id="site-nav">
+      <a href="index.html">Home</a>
+      <a href="capture.html">Capture</a>
+      <a href="present.html">Present</a>
+      <a href="compatibility.html">Compatibility</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="contact.html" class="cta">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Privacy</span>
+      <h1>Where your patients' photos live</h1>
+      <p class="lead">On the office phone and the office PC, encrypted, and nowhere else. DentalSnap has no cloud service and no account. Patient photos do not leave the office network.</p>
+    </div>
+  </div>
+
+  <section style="padding-top:8px">
+    <div class="wrap">
+      <div class="where-list">
+        <div class="card">
+          <div class="big">Office phone</div>
+          <p>Takes the photos. Keeps recent mounts in an encrypted store so they can be reviewed and edited chairside.</p>
+        </div>
+        <div class="card">
+          <div class="big">Office PC</div>
+          <p>Files photos into your practice management software and holds the office's DentalSnap archive in an encrypted store on the PC's own disk.</p>
+        </div>
+        <div class="card no">
+          <div class="big">Anywhere else</div>
+          <p>Nothing. No DentalSnap servers, no cloud storage, no copies sent to us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>How it is protected</h2>
+      <ul class="checklist">
+        <li><strong>Encrypted at rest.</strong> Photos and patient records are stored encrypted on the phone, the tablet and the PC. The keys are held in each device's own protected key store, so a copied file on its own cannot be opened.</li>
+        <li><strong>Encrypted in transit.</strong> When office devices sync with each other they do so over an encrypted connection, and only with devices that have been approved by someone in the office using a six-digit code.</li>
+        <li><strong>Office network only.</strong> Devices find each other on the office Wi-Fi. There is no relay, no server of ours in the middle, and the system keeps working when the internet is down.</li>
+        <li><strong>A dedicated phone.</strong> The phone that takes clinical photos stays in the office like any other clinical camera. Nothing is written to a personal photo library or a personal cloud backup.</li>
+        <li><strong>Your practice software stays the record.</strong> Photos sent to the chart are stored and backed up by your practice management software exactly as photos from any other camera are. DentalSnap's own archive sits inside the office's normal PC backup.</li>
+        <li><strong>PIN on the tablet.</strong> The tablet viewer locks with a PIN whenever it is put down, and leaving Presentation mode, used to show a patient their own photos, requires the PIN, so the tablet can be handed to a patient without exposing other charts.</li>
+      </ul>
+      <div class="grid grid-2" style="margin-top:24px">
+        <div>
+          <img class="shot" src="assets/shots/tablet-lock.jpg" alt="The tablet viewer's PIN screen" width="960" height="533">
+          <p class="shot-caption">The tablet asks for its PIN on every resume.</p>
+        </div>
+        <div>
+          <img class="shot" src="assets/shots/tablet-exit-presentation.jpg" alt="Leaving Presentation mode asks for the PIN, keeping other patients' photos private" width="960" height="533">
+          <p class="shot-caption">Leaving Presentation mode asks for it again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <h2>What we collect from your office</h2>
+      <p>No patient photos and no patient information. DentalSnap does not send anything from the office devices to us. During a support call we may ask you to describe what is on screen, read out a status line, or share your screen; what is shared then is your choice and is used only to resolve that request.</p>
+      <p>The DentalSnap phone app will be distributed through Google Play, and its data-safety form there will say the same thing: no data collected, no data shared.</p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap narrow">
+      <h2>Privacy law in British Columbia</h2>
+      <p>Private dental practices in BC are covered by the <em>Personal Information Protection Act</em> (PIPA) and, for some activities, the federal <em>Personal Information Protection and Electronic Documents Act</em> (PIPEDA). Both expect personal information to be protected with reasonable security and to be kept only where the office knows and controls it.</p>
+      <p>DentalSnap is designed so that the office stays in control: the photos are on the office's own devices, under its own encryption keys, inside its own backup. There is no data-residency question because the data does not leave the office.</p>
+      <p class="muted small">This page describes how DentalSnap is built. It is not legal advice; your College and your privacy officer remain the authority on your office's obligations.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap narrow">
+      <h2>What DentalSnap is, and is not</h2>
+      <p>DentalSnap is a photo capture and presentation tool. It helps the office take consistent clinical photographs, file them in the chart, and show them to the patient. It does not analyse photos, detect or measure anything, or make or suggest a diagnosis.</p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Questions for your privacy officer or IT provider?</h2>
+      <p>We are happy to walk through the details.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact.html">Contact</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="legal">
+      <p><strong>DentalSnap</strong> is a photo capture and presentation tool for dental offices. It does not detect, measure or diagnose anything. Photos are stored on your office's own devices; see the <a href="privacy.html">privacy page</a>.</p>
+      <p>&copy; 2026 DentalSnap. Made in British Columbia.</p>
+    </div>
+    <nav>
+      <a href="capture.html">Capture</a>
+      <a href="present.html">Present</a>
+      <a href="compatibility.html">Compatibility</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
